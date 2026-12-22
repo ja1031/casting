@@ -53,4 +53,10 @@ B, P = dict(S, url="https://b.org/", mode="board", listing=r"b\.org/auditions/[^
 o, _ = watch.board(B, P, cfg); assert len(o) == 1 and "Mainstage" in o[0]["title"] and "$500" in o[0]["desc"]
 o, _ = watch.board(B, P, cfg); assert o == []
 watch.requests.get, watch.fetch, watch.time.sleep = rg, ff, sl
+I = lambda k: dict(id=k, title=k, link="u", desc="d", date="2026-01-01")
+q = {"items": [I("a"), I("b")]}
+assert len(watch.digest(q)) == 1 and q["digests"][0]["title"].startswith("2 new")
+q["items"].insert(0, I("c")); assert len(watch.digest(q)) == 1 and "c" not in q["sent"]   # same day: held
+watch.TODAY += datetime.timedelta(days=1); assert len(watch.digest(q)) == 2 and q["digests"][0]["title"].startswith("1 new")
+watch.TODAY += datetime.timedelta(days=1); assert len(watch.digest(q)) == 2                # nothing new: no item
 print("filters ok")

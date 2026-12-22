@@ -8,6 +8,9 @@ Checks theater casting pages once a day and publishes new audition text as RSS.
 3. Actions tab > "Update casting feed" > **Run workflow**.
 4. Your feeds: `https://ja1031.github.io/casting/all.xml` (every region) and `/los-angeles.xml`.
 
+## Email
+Connect Zapier (or similar) to `all.xml` only. It gets at most one item a day, combining everything new, and none on days with nothing new. Extra runs the same day are held for the next day. The region feeds have one item per notice, so they can trigger several emails.
+
 ## Add a region
 Add rows to `sources.json` with a new `region`, such as `"seattle"`. The next run creates `seattle.xml` and adds those theaters to `all.xml`.
 - `mode: "all"`: a page only about auditions; any new text is reported.

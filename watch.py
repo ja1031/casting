@@ -190,13 +190,27 @@ def board(s, p, cfg):
     p.update(lines=[], seen=sorted(seen & set(links)), fails=0, error="", match=bool(out) or p.get("match", False))
     return out, ""
 
+def digest(st):
+    """all.xml gets at most one item per day, holding everything not sent yet. Email tools send one message per item."""
+    day, sent = TODAY.isoformat(), set(st.get("sent", []))
+    waiting = [i for i in st["items"] if i["id"] not in sent]
+    done = st.setdefault("digests", [])
+    if waiting and not any(d["day"] == day for d in done):
+        n = len(waiting)
+        desc = "<hr>".join(f"<h3><a href=\"{html.escape(i['link'])}\">{html.escape(i['title'])}</a></h3>{i['desc']}" for i in waiting)
+        done.insert(0, dict(id="digest-" + day, day=day, region="all", kind="digest", link=(BASE or "https://example.com") + "/",
+            title=f"{n} new audition notice{'s' * (n != 1)}: {TODAY:%b} {TODAY.day}", desc=desc, date=NOW.isoformat()))
+        st["sent"] = (st.get("sent", []) + [i["id"] for i in waiting])[-1000:]
+    st["digests"] = done[:30]
+    return st["digests"]
+
 def main():
     src = json.load(open("sources.json", encoding="utf-8"))
     cfg = json.load(open("filters.json", encoding="utf-8"))
     st = json.load(open("state.json", encoding="utf-8")) if os.path.exists("state.json") else {"pages": {}, "items": []}
     sig = json.dumps(cfg, sort_keys=True)
     if st.get("filters") != sig:  # filters changed: rebuild the list from scratch
-        st = {"pages": {}, "items": [], "filters": sig}
+        st = {"pages": {}, "items": [], "filters": sig, "digests": st.get("digests", []), "sent": st.get("sent", [])}
     new, watched = [], [s for s in src if not s.get("skip")]
     pages = [s["url"] for s in watched if s["mode"] != "board"]
     with ThreadPoolExecutor(6) as pool:  # different sites, so a few at a time is still gentle on each
@@ -227,7 +241,7 @@ def main():
     st["items"] = [i for i in st["items"] if i["date"] > cut][:300]
     json.dump(st, open("state.json","w",encoding="utf-8"), indent=1, ensure_ascii=False)
     os.makedirs("site", exist_ok=True)
-    rss("Theater Casting: All Regions", st["items"], "all.xml")
+    rss("Theater Casting: Daily Digest", digest(st), "all.xml")
     for r in sorted({s["region"] for s in watched}):
         rss(f"Theater Casting: {r.replace('-', ' ').title()}", [i for i in st["items"] if i["region"] == r], f"{r}.xml")
     st["held"] = held + [h for h in st.get("held", []) if h["link"] not in {x["link"] for x in held}]
