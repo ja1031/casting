@@ -18,6 +18,7 @@ Add rows to `sources.json` with a new `region`, such as `"seattle"`. The next ru
 Edit `filters.json`. The next run rebuilds the list with the new settings.
 - A role matches if its age range overlaps `age_min`-`age_max` and it is male, any gender, or doesn't say.
 - A role that lists ethnicities must include Caucasian/white or be open to all. Roles that don't mention it stay in.
+- `already_auditioned`: show titles to hide, such as `["The Counter"]`.
 - `include_notices_without_role_details: false` hides notices that don't describe their roles.
 - A theater with `"skip": "reason"` in `sources.json` isn't checked. Delete that line to bring it back.
 

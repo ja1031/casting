@@ -16,4 +16,14 @@ assert J("AUDITIONS: THE CRUCIBLE","Abigail: Female, 18-25") is None
 assert J("AUDITIONS: THE CRUCIBLE","Proctor: Male, 35-45")[0]
 assert J("AUDITIONS: CHICAGO","Billy: Male, 35-50") is None
 assert J("Company Auditions","Proctor: Male, 35-45")[0]
+
+import watch
+S = dict(name="T", city="X", url="u", region="r", pay="unconfirmed", pay_basis="", mode="all")
+old = ["The Counter","Audition dates: January 4, 2099","Paul:","Male, 45-65, Any Ethnicity"]
+R = lambda new: watch.report(S, old + new, set(old), False, cfg)
+assert watch.report(S, old, set(), True, cfg) == []                       # already auditioned
+assert R(["Medea","Auditions March 3, 2099","Medea:","Female, 30-45"]) == []   # new show, no match
+x = R(["Medea","Auditions March 3, 2099","Jason:","Male, 35-50, White"])
+assert len(x) == 1 and "Jason" in x[0]["desc"] and "Paul" not in x[0]["desc"]
+assert "roles not listed" in R(["Auditions for our spring play: March 3, 2099"])[0]["title"]
 print("filters ok")

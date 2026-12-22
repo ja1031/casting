@@ -90,7 +90,9 @@ def report(s, lines, old, first, cfg):
         up = upcoming(sec)
         added = [l for l in sec if l not in old and len(l) > 3 and not (len(l) > 40 and not DATE.search(l) and difflib.get_close_matches(l, old, 1, 0.97))]
         if (first and not up) or not added: continue
-        verdict = rf.judge(sec, cfg)
+        if any(re.search(rf"\b{re.escape(t)}\b", l, re.I) for t in cfg.get("already_auditioned", []) for l in added): continue
+        # if the new text describes roles, judge those roles only, not older ones still on the page
+        verdict = rf.judge(added if not first and rf.roles(added, cfg) else sec, cfg)
         if verdict is None: continue
         hits, described = verdict
         if hits: body = ["Role: " + h for h in hits] + up
