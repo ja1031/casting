@@ -1,0 +1,28 @@
+name: Update casting feed
+on:
+  schedule:
+    - cron: "17 12 * * *"   # daily, 4:17 AM Pacific standard time / 5:17 AM daylight time
+  workflow_dispatch:
+permissions: {contents: write, pages: write, id-token: write}
+concurrency: {group: feed, cancel-in-progress: false}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.deploy.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests beautifulsoup4
+      - id: pages
+        uses: actions/configure-pages@v5
+      - run: python watch.py
+        env: {FEED_BASE_URL: "${{ steps.pages.outputs.base_url }}"}
+      - run: |
+          git config user.name "casting-feed"
+          git config user.email "casting-feed@users.noreply.github.com"
+          git add state.json site && git commit -m "Daily check" && git push || echo "Nothing to save"
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: deploy
+        uses: actions/deploy-pages@v4
