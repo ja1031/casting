@@ -1,0 +1,8 @@
+{
+ "gender": "male",
+ "age_min": 30,
+ "age_max": 50,
+ "ethnicity": "caucasian",
+ "exclude_musicals": true,
+ "include_notices_without_role_details": true
+}

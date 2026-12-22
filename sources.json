@@ -19,7 +19,8 @@
   "url": "https://musical.org/auditions/",
   "mode": "all",
   "pay": "confirmed",
-  "pay_basis": "$1,054/week Equity, $17.40/hour non-Equity (its audition page)"
+  "pay_basis": "$1,054/week Equity, $17.40/hour non-Equity (its audition page)",
+  "skip": "musicals only"
  },
  {
   "region": "los-angeles",
@@ -30,7 +31,8 @@
   "url": "https://www.thegemoc.com/audition",
   "mode": "all",
   "pay": "confirmed",
-  "pay_basis": "Stipend: $700 main stage, $400 studio (its 2027 audition PDF)"
+  "pay_basis": "Stipend: $700 main stage, $400 studio (its 2027 audition PDF)",
+  "skip": "every 2027 audition is a singing call"
  },
  {
   "region": "los-angeles",

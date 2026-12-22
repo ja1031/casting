@@ -14,9 +14,16 @@ Add rows to `sources.json` with a new `region`, such as `"seattle"`. The next ru
 - `mode: "casting"`: a general jobs page; only acting-related text is reported.
 - `pay`: `confirmed` or `unconfirmed`, with the evidence in `pay_basis`. Pay is typed in by hand, not detected.
 
-## What it reports
-- First check: an item only if the page shows an upcoming audition date.
-- After that: any new text on the page. Some of it will be minor wording changes.
-- If a page can't be read three days running, you get an item telling you to check it by hand.
+## Change the filters
+Edit `filters.json`. The next run rebuilds the list with the new settings.
+- A role matches if its age range overlaps `age_min`-`age_max` and it is male, any gender, or doesn't say.
+- A role that lists ethnicities must include Caucasian/white or be open to all. Roles that don't mention it stay in.
+- `include_notices_without_role_details: false` hides notices that don't describe their roles.
+- A theater with `"skip": "reason"` in `sources.json` isn't checked. Delete that line to bring it back.
 
-It can't read PDFs, social media, Actors Access, Backstage or the Equity portal.
+## What it reports
+- First check: matching notices that show an upcoming audition date.
+- After that: any new or changed notice that matches.
+- Pages that can't be read are marked on the web page, not in the feed.
+
+The filters read plain text, so an unusual breakdown can be misjudged. It can't read PDFs, social media, Actors Access, Backstage or the Equity portal.

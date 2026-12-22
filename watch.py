@@ -7,6 +7,7 @@ from math import radians, sin, cos, asin, sqrt
 from zoneinfo import ZoneInfo
 import requests
 from bs4 import BeautifulSoup
+import rolefilter as rf
 
 BASE = os.environ.get("FEED_BASE_URL", "").rstrip("/")
 NOW = datetime.now(timezone.utc)
@@ -74,13 +75,33 @@ def upcoming(lines):
     """Lines giving a date from today on, on or just under an audition/deadline heading."""
     hits, ctx, title = [], 0, ""
     for n, l in enumerate(lines):
-        if re.search(r"now casting for|auditions? for", l, re.I): title = l if len(l) > 45 else f"{l} {lines[n+1] if n+1 < len(lines) else ''}"
+        if rf.SECTION.search(l): title = l if len(l) > 45 else f"{l} {lines[n+1] if n+1 < len(lines) else ''}"
         if CALL.search(l): ctx = 3
         elif re.search(r"perform|rehears|opening|closing|tech", l, re.I): ctx = 0
         if ctx and any(d >= TODAY for d in dates(l)) and not re.match(r"(first )?(performance|rehearsal|preview|opening|closing)", l, re.I):
             hits.append(f"{title}: {l}" if title and len(l) < 60 and title != l else l)
         ctx = max(0, ctx-1)
     return hits
+
+def report(s, lines, old, first, cfg):
+    """Feed items for each notice on the page that is new (or dated ahead, on a first check) and passes the filters."""
+    out = []
+    for sec in rf.sections(lines):
+        up = upcoming(sec)
+        added = [l for l in sec if l not in old and len(l) > 3 and not (len(l) > 40 and not DATE.search(l) and difflib.get_close_matches(l, old, 1, 0.97))]
+        if (first and not up) or not added: continue
+        verdict = rf.judge(sec, cfg)
+        if verdict is None: continue
+        hits, described = verdict
+        if hits: body = ["Role: " + h for h in hits] + up
+        elif first or any(CALL.search(l) or ACT.search(l) or list(dates(l)) for l in added):
+            body = ["No role ages or genders listed. Check the page."] + (up if first else [l for l in added if not rf.musical_line(l)])
+            if len(body) == 1: continue
+        else: continue
+        name = rf.SECTION.search(sec[0]) and (sec[0] if len(sec[0]) > 45 or len(sec) < 2 else f"{sec[0]} {sec[1]}")
+        what = f"{len(hits)} matching role{'s' * (len(hits) != 1)}" if hits else "new notice, roles not listed"
+        out.append(item(s, "roles" if hits else "unspecified", f"{s['name']}: {what}" + (f" ({name})" if name else ""), body))
+    return out
 
 def item(s, kind, title, lines):
     body = "".join(f"<li>{html.escape(l[:300])}</li>" for l in lines[:12])
@@ -105,29 +126,27 @@ def rss(title, items, path):
 
 def main():
     src = json.load(open("sources.json", encoding="utf-8"))
+    cfg = json.load(open("filters.json", encoding="utf-8"))
     st = json.load(open("state.json", encoding="utf-8")) if os.path.exists("state.json") else {"pages": {}, "items": []}
-    new = []
-    for s in src:
+    sig = json.dumps(cfg, sort_keys=True)
+    if st.get("filters") != sig:  # filters changed: rebuild the list from scratch
+        st = {"pages": {}, "items": [], "filters": sig}
+    new, watched = [], [s for s in src if not s.get("skip")]
+    for s in watched:
         p = st["pages"].setdefault(s["url"], {"lines": None, "fails": 0})
         lines, err = fetch(s["url"]); time.sleep(4)
         if lines and p["lines"] and len(" ".join(lines)) < 0.2*len(" ".join(p["lines"])) and p["fails"] < 2:
             lines, err = None, "page suddenly much shorter; rechecking next run"
         if lines is None:
             p["fails"] += 1; p["error"] = err
-            if p["fails"] == 3: new.append(item(s, "problem", f"{s['name']}: page can't be read, check it by hand", [err]))
             print(f"FAIL  {s['name']}: {err}"); continue
-        keep = lines if s["mode"] == "all" else [l for i,l in enumerate(lines) if any(ACT.search(k) for k in lines[max(0,i-1):i+2])]
-        up = upcoming(keep)
-        if p["lines"] is None:
-            if up: new.append(item(s, "open", f"{s['name']}: audition dates posted", up))
-            note = "first check"
-        else:
-            old = set(p["lines"])
-            added = [l for l in keep if l not in old and len(l) > 3 and not (len(l) > 40 and difflib.get_close_matches(l, old, 1, 0.97) and not DATE.search(l))]
-            if added: new.append(item(s, "open" if upcoming(added) else "update", f"{s['name']}: casting page updated", added))
-            note = f"{len(added)} new lines"
-        p.update(lines=keep if s["mode"] == "casting" else lines, fails=0, error="", checked=NOW.isoformat(), upcoming=up)
-        print(f"ok    {s['name']}: {note}, {len(up)} upcoming dates")
+        if s["mode"] == "casting":
+            lines = [l for i, l in enumerate(lines) if any(ACT.search(k) or rf.roles([k], cfg) for k in lines[max(0,i-2):i+3])]
+        first, old = p["lines"] is None, set(p["lines"] or [])
+        found = report(s, lines, old, first, cfg)
+        new += found
+        p.update(lines=lines, fails=0, error="", checked=NOW.isoformat(), match=bool(found) or (p.get("match", False) and set(lines) == old))
+        print(f"ok    {s['name']}: {'first check' if first else str(len(set(lines)-old))+' new lines'}, {len(found)} matching notices")
     seen = {i["id"] for i in st["items"]}
     st["items"] = [i for i in new if i["id"] not in seen] + st["items"]
     cut = (NOW - timedelta(days=120)).isoformat()
@@ -135,24 +154,25 @@ def main():
     json.dump(st, open("state.json","w",encoding="utf-8"), indent=1, ensure_ascii=False)
     os.makedirs("site", exist_ok=True)
     rss("Theater Casting: All Regions", st["items"], "all.xml")
-    for r in sorted({s["region"] for s in src}):
+    for r in sorted({s["region"] for s in watched}):
         rss(f"Theater Casting: {r.replace('-',' ').title()}", [i for i in st["items"] if i["region"] == r], f"{r}.xml")
-    page(src, st)
-    ok = sum(st["pages"][s["url"]]["fails"] == 0 for s in src)
-    print(f"{ok}/{len(src)} pages read, {len(new)} new items")
-    if ok < len(src)/2: sys.exit("More than half the pages failed")
+    page(src, st, cfg)
+    ok = sum(st["pages"][s["url"]]["fails"] == 0 for s in watched)
+    print(f"{ok}/{len(watched)} pages read, {len(new)} new items")
+    if ok < len(watched)/2: sys.exit("More than half the pages failed")
 
-def page(src, st):
+def page(src, st, cfg):
     e = html.escape
-    its = "".join(f"<article><h3><a href='{e(i['link'])}'>{e(i['title'])}</a></h3><small>{i['date'][:10]}</small>{i['desc']}</article>" for i in st["items"][:40]) or "<p>Nothing yet.</p>"
+    its = "".join(f"<article><h3><a href='{e(i['link'])}'>{e(i['title'])}</a></h3><small>{i['date'][:10]}</small>{i['desc']}</article>" for i in st["items"][:40]) or "<p>No matching roles right now.</p>"
     rows = ""
     for s in sorted(src, key=lambda s: (s["region"], s["pay"], s["name"])):
-        p = st["pages"][s["url"]]
-        stat = "Can't read: "+p["error"] if p["fails"] else ("Dates posted" if p.get("upcoming") else "No upcoming dates found")
+        p = st["pages"].get(s["url"], {"fails": 0})
+        stat = "Can't read: "+p["error"] if p["fails"] else ("Matching notice" if p.get("match") else "Nothing matching")
+        if s.get("skip"): stat = "Not watched: " + s["skip"]
         mi = f" · {miles(s['lat'], s['lon']):.0f} mi" if s["region"] == "los-angeles" else ""
         rows += f"<li><a href='{e(s['url'])}'>{e(s['name'])}</a><small>{e(s['city'])}{mi} · {e(stat)}</small><small>{'Pays' if s['pay']=='confirmed' else 'Pay unconfirmed'}: {e(s['pay_basis'])}</small></li>"
     open("site/index.html","w",encoding="utf-8").write(f"""<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Theater casting feed</title>
 <link rel=alternate type="application/rss+xml" href=all.xml><style>:root{{color-scheme:light dark}}body{{font:16px/1.5 system-ui;max-width:42rem;margin:auto;padding:1.25rem}}small{{display:block;opacity:.75;font-size:.85rem}}article,.w li{{border-top:1px solid #8885;padding:.8rem 0}}h3{{margin:0;font-size:1.05rem}}.w{{list-style:none;padding:0}}article ul{{padding-left:1.2rem;margin:.4rem 0}}article p{{margin:.4rem 0}}li{{overflow-wrap:anywhere}}</style>
-<h1>Theater casting feed</h1><p>Last checked {NOW.astimezone(ZoneInfo("America/Los_Angeles")):%b %d, %Y, %I:%M %p} Pacific. <a href=all.xml>RSS feed</a></p><h2>Latest</h2>{its}<h2>Pages watched</h2><ul class=w>{rows}</ul></html>""")
+<h1>Theater casting feed</h1><p>Last checked {NOW.astimezone(ZoneInfo("America/Los_Angeles")):%b %d, %Y, %I:%M %p} Pacific. <a href=all.xml>RSS feed</a></p><p>Showing roles for men {cfg["age_min"]}–{cfg["age_max"]}, Caucasian or open ethnicity{", no musicals" if cfg["exclude_musicals"] else ""}.</p><h2>Latest</h2>{its}<h2>Pages watched</h2><ul class=w>{rows}</ul></html>""")
 
 if __name__ == "__main__": main()
