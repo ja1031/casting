@@ -64,8 +64,8 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
-   "match": true
+   "checked": "2026-12-22T19:31:41.096199+00:00",
+   "match": false
   },
   "https://www.lbshakespeare.org/pages/audition-notice": {
    "lines": [
@@ -114,20 +114,13 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://theatricum.com/about-us/auditions/": {
-   "lines": [
-    "2027 Auditions",
-    "Instructions on how to submit yourself for consideration for the 2027 Repertory Season will be posted here when casting begins.",
-    "Will Geer Theatricum Botanicum is deeply committed to inclusion of all artists and is actively seeking artists of diverse racial and ethnic backgrounds, gender identities, and ages to participate in our Repertory season. We, through our casting choices, seek to create opportunities for artists who are far too often under-represented on the American stage.",
-    "Back to www.theatricum.com"
-   ],
-   "fails": 0,
-   "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
-   "match": false
+   "lines": null,
+   "fails": 1,
+   "error": "ConnectTimeout"
   },
   "https://www.kingsmenshakespeare.org/festival/auditions.html": {
    "lines": [
@@ -152,7 +145,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://indieshakes.org/opportunities": {
@@ -164,7 +157,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.anoisewithin.org/about-us/auditions/": {
@@ -180,7 +173,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.scr.org/about/about-scr-landing/employment-and-auditions/": {
@@ -199,7 +192,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://ictlongbeach.org/auditions-for-artists/": {
@@ -240,7 +233,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.pasadenaplayhouse.org/jobs": {
@@ -272,13 +265,13 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://lagunaplayhouse.com/work-with-us/": {
    "lines": null,
-   "fails": 2,
-   "error": "HTTP 520"
+   "fails": 1,
+   "error": "HTTP 202"
   },
   "https://mccoyrigby.com/casting/": {
    "lines": [
@@ -310,7 +303,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.eastwestplayers.org/ewp-casting": {
@@ -330,7 +323,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.latinotheaterco.org/casting": {
@@ -346,7 +339,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.octheatreguild.org/regional-auditions": {
@@ -386,7 +379,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://bostoncourtpasadena.org/workwithus/": {
@@ -403,7 +396,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://antaeus.org/auditions-announcements": {
@@ -414,7 +407,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.shakespearecenter.org/auditions": {
@@ -425,7 +418,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://shakespearebythesea.org/participate/audition/": {
@@ -439,7 +432,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://odysseytheatre.com/about/auditions/": {
@@ -462,7 +455,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://www.scshakespearefest.org/auditions": {
@@ -485,13 +478,13 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   },
   "https://thewaywardartist.org/audition/": {
    "lines": null,
-   "fails": 2,
-   "error": "ConnectionError"
+   "fails": 1,
+   "error": "HTTP 202"
   },
   "https://mavericktheater.com/auditions/": {
    "lines": [
@@ -510,21 +503,10 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:25:36.430843+00:00",
+   "checked": "2026-12-22T19:31:41.096199+00:00",
    "match": false
   }
  },
- "items": [
-  {
-   "id": "b32d786251a60f590475a466e0623823e4d60bf7",
-   "region": "los-angeles",
-   "theater": "Chance Theater",
-   "kind": "roles",
-   "title": "Chance Theater: 1 matching role",
-   "link": "https://chancetheater.com/get-involved/auditions-2/",
-   "desc": "<p><b>Anaheim</b> · Pays: $17.40/hour, non-union roles (its audition page, Dec 2026)</p><ul><li>Role: Paul: Male, 45-65, Any Ethnicity</li><li>By invitation only. Monday, January 4, 2027 at 6pm.</li><li>When: December 21 &amp; 22 from 6pm – 10:00pm each day.</li></ul>",
-   "date": "2026-12-22T19:25:36.430843+00:00"
-  }
- ],
- "filters": "{\"age_max\": 50, \"age_min\": 30, \"ethnicity\": \"caucasian\", \"exclude_musicals\": true, \"gender\": \"male\", \"include_notices_without_role_details\": true}"
+ "items": [],
+ "filters": "{\"age_max\": 50, \"age_min\": 30, \"already_auditioned\": [\"The Counter\"], \"ethnicity\": \"caucasian\", \"exclude_musicals\": true, \"gender\": \"male\", \"include_notices_without_role_details\": true}"
 }
