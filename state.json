@@ -64,7 +64,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": [
     "By invitation only. Monday, January 4, 2027 at 6pm.",
     "When: December 21 & 22 from 6pm – 10:00pm each day."
@@ -192,7 +192,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": [
     "All offers for The Prince of Egypt have been sent. Casting for West Side Story is currently working. Our first round of auditions for School of Rock and Kimberly Akimbo is tentatively scheduled for mid-March 2027."
    ]
@@ -260,7 +260,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": [
     "One More Productions is Now Casting for Anything Goes: February 8, 2027",
     "One More Productions is Now Casting for The Bridges of Madison County: March 29, 2027",
@@ -316,7 +316,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://theatricum.com/about-us/auditions/": {
@@ -328,7 +328,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.kingsmenshakespeare.org/festival/auditions.html": {
@@ -354,7 +354,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://indieshakes.org/opportunities": {
@@ -365,7 +365,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.anoisewithin.org/about-us/auditions/": {
@@ -381,7 +381,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.scr.org/about/about-scr-landing/employment-and-auditions/": {
@@ -397,7 +397,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://ictlongbeach.org/auditions-for-artists/": {
@@ -438,7 +438,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.pasadenaplayhouse.org/jobs": {
@@ -463,12 +463,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://lagunaplayhouse.com/work-with-us/": {
    "lines": null,
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 520"
   },
   "https://mccoyrigby.com/casting/": {
@@ -501,7 +501,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.eastwestplayers.org/ewp-casting": {
@@ -521,7 +521,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.latinotheaterco.org/casting": {
@@ -537,7 +537,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.octheatreguild.org/regional-auditions": {
@@ -577,7 +577,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://bostoncourtpasadena.org/workwithus/": {
@@ -591,7 +591,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://antaeus.org/auditions-announcements": {
@@ -602,13 +602,19 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.shakespearecenter.org/auditions": {
-   "lines": null,
-   "fails": 1,
-   "error": "HTTP 429"
+   "lines": [
+    "Auditions",
+    "There are no casting opportunities available at this time. Please continue to check this page or join our mailing list for updates.",
+    "Join Our Mailing List"
+   ],
+   "fails": 0,
+   "error": "",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
+   "upcoming": []
   },
   "https://shakespearebythesea.org/participate/audition/": {
    "lines": [
@@ -621,7 +627,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://odysseytheatre.com/about/auditions/": {
@@ -644,7 +650,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://www.scshakespearefest.org/auditions": {
@@ -667,13 +673,13 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   },
   "https://thewaywardartist.org/audition/": {
    "lines": null,
-   "fails": 1,
-   "error": "ProxyError"
+   "fails": 2,
+   "error": "ConnectionError"
   },
   "https://mavericktheater.com/auditions/": {
    "lines": [
@@ -692,7 +698,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-22T19:06:04.311377+00:00",
+   "checked": "2026-12-22T19:23:08.875184+00:00",
    "upcoming": []
   }
  },
