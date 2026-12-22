@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
-<title>Theater Casting: Los Angeles</title><link>https://ja1031.github.io/casting/</link>
+<title>Theater Casting: Los Angeles</title><link>https://example.com/</link>
 <description>New audition and casting text found on theater websites</description><language>en-us</language>
-<lastBuildDate>Tue, 22 Dec 2026 19:31:41 +0000</lastBuildDate>
-<atom:link href="https://ja1031.github.io/casting/los-angeles.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Tue, 22 Dec 2026 20:09:19 +0000</lastBuildDate>
 </channel></rss>

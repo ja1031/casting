@@ -7,5 +7,10 @@
  "include_notices_without_role_details": true,
  "already_auditioned": [
   "The Counter"
- ]
+ ],
+ "regions_needing_housing_or_high_pay": [
+  "new-york",
+  "new-england"
+ ],
+ "high_pay_per_week": 1000
 }

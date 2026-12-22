@@ -12,6 +12,7 @@ Checks theater casting pages once a day and publishes new audition text as RSS.
 Add rows to `sources.json` with a new `region`, such as `"seattle"`. The next run creates `seattle.xml` and adds those theaters to `all.xml`.
 - `mode: "all"`: a page only about auditions; any new text is reported.
 - `mode: "casting"`: a general jobs page; only acting-related text is reported.
+- `mode: "board"`: a listings board; each listing is opened and judged on its own.
 - `pay`: `confirmed` or `unconfirmed`, with the evidence in `pay_basis`. Pay is typed in by hand, not detected.
 
 ## Change the filters
@@ -20,6 +21,7 @@ Edit `filters.json`. The next run rebuilds the list with the new settings.
 - A role that lists ethnicities must include Caucasian/white or be open to all. Roles that don't mention it stay in.
 - `already_auditioned`: show titles to hide, such as `["The Counter"]`.
 - `include_notices_without_role_details: false` hides notices that don't describe their roles.
+- Regions in `regions_needing_housing_or_high_pay` only show notices that mention housing or pay at least `high_pay_per_week`. Others are listed under "Held back" on the web page.
 - A theater with `"skip": "reason"` in `sources.json` isn't checked. Delete that line to bring it back.
 
 ## What it reports

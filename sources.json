@@ -264,5 +264,747 @@
   "mode": "all",
   "pay": "unconfirmed",
   "pay_basis": "Not stated"
+ },
+ {
+  "region": "arizona",
+  "name": "Arizona Theatre Company",
+  "city": "Tucson / Tempe",
+  "url": "https://atc.org/auditions-submissions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$1,135/week Equity (2026-27 season notice)"
+ },
+ {
+  "region": "arizona",
+  "name": "Southwest Shakespeare Company",
+  "city": "Mesa",
+  "url": "https://www.swshakespeare.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "All roles paid; amount not given (2026-27 notice)"
+ },
+ {
+  "region": "arizona",
+  "name": "Flagstaff Shakespeare Festival",
+  "city": "Flagstaff",
+  "url": "https://flagshakes.org/jobs/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$300-$1,000 stipend, plus housing and travel stipends for out-of-town actors; non-Equity (its jobs page)"
+ },
+ {
+  "region": "arizona",
+  "name": "The Rogue Theatre",
+  "city": "Tucson",
+  "url": "https://www.theroguetheatre.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "All actors paid; amount not given (its audition page)"
+ },
+ {
+  "region": "arizona",
+  "name": "Live Theatre Workshop",
+  "city": "Tucson",
+  "url": "https://www.livetheatreworkshop.org/audition",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Set stipend by role size (its audition page)"
+ },
+ {
+  "region": "arizona",
+  "name": "Childsplay",
+  "city": "Tempe",
+  "url": "https://childsplayaz.org/employment/",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "Paid positions for actors; amount not given (its site)"
+ },
+ {
+  "region": "arizona",
+  "name": "The Phoenix Theatre Company",
+  "city": "Phoenix",
+  "url": "https://phoenixtheatre.com/about-us/audition-callback-and-casting-information/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "arizona",
+  "name": "Black Theatre Troupe",
+  "city": "Phoenix",
+  "url": "https://www.blacktheatretroupe.org/new-page-3",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "arizona",
+  "name": "Invisible Theatre",
+  "city": "Tucson",
+  "url": "https://invisibletheatre.com/opportunities",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "arizona",
+  "name": "Borderlands Theater",
+  "city": "Tucson",
+  "url": "https://www.borderlandstheater.org/general-auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "nevada",
+  "name": "A Public Fit",
+  "city": "Las Vegas",
+  "url": "https://apublicfit.org/audition/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Small stipend (its 2026-27 audition page)"
+ },
+ {
+  "region": "nevada",
+  "name": "Vegas Theatre Company",
+  "city": "Las Vegas",
+  "url": "https://www.theatre.vegas/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$1,000 stipend (an older notice, dated)"
+ },
+ {
+  "region": "nevada",
+  "name": "Lake Tahoe Shakespeare Festival",
+  "city": "Incline Village",
+  "url": "https://laketahoeshakespeare.com/auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Holds Equity auditions, sees non-Equity if time allows; rate not confirmed"
+ },
+ {
+  "region": "nevada",
+  "name": "Nevada Conservatory Theatre",
+  "city": "Las Vegas",
+  "url": "https://callboard.sites.unlv.edu/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated; university company, open to the community"
+ },
+ {
+  "region": "nevada",
+  "name": "Bruka Theatre",
+  "city": "Reno",
+  "url": "https://www.bruka.org/auditionscastlists",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Theatre Puget Sound board",
+  "city": "Seattle area",
+  "url": "https://theatrepugetsound.org/torch/jobs-and-auditions/",
+  "mode": "board",
+  "pay": "unconfirmed",
+  "pay_basis": "Varies; unpaid and film listings are filtered out",
+  "listing": "theatrepugetsound\\.org/auditions/[^/]+/?$",
+  "skip_text": "audition type:\\s*(film|commercial)|film/tv"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Seattle Rep",
+  "city": "Seattle",
+  "url": "https://www.seattlerep.org/about-us/employment/casting",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$889-$1,213/week Equity (2026-27 season notice)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Taproot Theatre",
+  "city": "Seattle",
+  "url": "https://taproottheatre.org/auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$20.76/hour non-Equity, $639/week Equity (2027 season notice)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Seattle Public Theater",
+  "city": "Seattle",
+  "url": "https://www.seattlepublictheater.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$125/week rehearsal stipend plus $22.14/hour for performances, non-union (its audition page)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Seattle Children's Theatre",
+  "city": "Seattle",
+  "url": "https://www.sct.org/about-us/work-with-us/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Union Arts Center (formerly ACT)",
+  "city": "Seattle",
+  "url": "https://www.unionartscenter.org/about/work-with-us/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "ArtsWest",
+  "city": "Seattle",
+  "url": "https://www.artswest.org/artist-submissions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Sound Theatre Company",
+  "city": "Seattle",
+  "url": "https://soundtheatrecompany.org/work-with-us/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Key City Public Theatre",
+  "city": "Port Townsend",
+  "url": "https://keycitypublictheatre.org/auditions",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Portland Center Stage",
+  "city": "Portland",
+  "url": "https://www.pcs.org/about/casting-and-script-submission",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "$889-$1,213/week Equity (2026-27 season notice)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Artists Repertory Theatre",
+  "city": "Portland",
+  "url": "https://artistsrep.org/about/audition-information/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$711.20/week Equity (2026-27 season notice)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Portland Playhouse",
+  "city": "Portland",
+  "url": "https://portlandplayhouse.org/auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$697/week Equity, projected (2026-27 season notice)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Profile Theatre",
+  "city": "Portland",
+  "url": "https://profiletheatre.org/auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$612/week Equity (its audition page)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Experience Theatre Project",
+  "city": "Beaverton / Aloha",
+  "url": "https://www.experiencetheatreproject.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$400-$1,200 stipend, non-Equity (its audition page)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Bag&Baggage",
+  "city": "Hillsboro",
+  "url": "https://bagnbaggage.org/audition-information/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Minimum-wage hourly pay (its audition page)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Oregon Children's Theatre",
+  "city": "Portland",
+  "url": "https://www.octc.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$20/hour (its audition page)"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "PATA citywide auditions",
+  "city": "Portland",
+  "url": "https://portlandtheatre.com/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Varies by company"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Third Rail Repertory",
+  "city": "Portland",
+  "url": "https://thirdrailrep.org/audition/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Clackamas Repertory",
+  "city": "Oregon City",
+  "url": "https://clackamasrep.org/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Corrib Theatre",
+  "city": "Portland",
+  "url": "https://www.corribtheatre.org/auditions",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Milagro",
+  "city": "Portland",
+  "url": "https://milagro.org/casting-script-submissions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "pacific-northwest",
+  "name": "Oregon Contemporary Theatre",
+  "city": "Eugene",
+  "url": "https://www.octheatre.org/audition",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "nashville",
+  "name": "Nashville Repertory Theatre",
+  "city": "Nashville",
+  "url": "https://nashvillerep.org/",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "Equity contracts (LOA and SPT); rate not confirmed"
+ },
+ {
+  "region": "nashville",
+  "name": "Studio Tenn",
+  "city": "Franklin",
+  "url": "https://www.studiotenn.com/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$697/week Equity (2026-27 season notice)"
+ },
+ {
+  "region": "nashville",
+  "name": "Nashville Shakespeare Festival",
+  "city": "Nashville",
+  "url": "https://www.nashvilleshakes.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Holds Equity auditions; rate not confirmed"
+ },
+ {
+  "region": "nashville",
+  "name": "Street Theatre Company",
+  "city": "Nashville",
+  "url": "https://www.streettheatrecompany.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Stipend; amount not given (its audition page)"
+ },
+ {
+  "region": "nashville",
+  "name": "Verge Theater",
+  "city": "Nashville",
+  "url": "https://www.vergetheater.com/audition",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "nashville",
+  "name": "Actors Bridge Ensemble",
+  "city": "Nashville",
+  "url": "https://actorsbridge.org/currentseason/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "nashville",
+  "name": "Cumberland County Playhouse",
+  "city": "Crossville",
+  "url": "https://ccplayhouse.com/casting-auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "nashville",
+  "name": "Roxy Regional Theatre",
+  "city": "Clarksville",
+  "url": "https://roxyregionaltheatre.org/get-involved/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-york",
+  "name": "Hudson Valley Shakespeare",
+  "city": "Garrison",
+  "url": "https://hvshakespeare.org/join-our-team",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "Equity company; rate and housing not confirmed"
+ },
+ {
+  "region": "new-york",
+  "name": "Red Bull Theater",
+  "city": "New York",
+  "url": "https://www.redbulltheater.com/opportunities",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-york",
+  "name": "Irish Repertory Theatre",
+  "city": "New York",
+  "url": "https://irishrep.org/about-us/work-with-us",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-york",
+  "name": "Soho Rep",
+  "city": "New York",
+  "url": "https://sohorep.org/jobs/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-york",
+  "name": "TheaterWorksUSA",
+  "city": "New York / touring",
+  "url": "https://twusa.org/about/work-with-us/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "The Public Theatre",
+  "city": "Lewiston, ME",
+  "url": "https://thepublictheatre.org/audition/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Equity contract (SPT 9); provides housing and transportation for out-of-state actors (its audition page)",
+  "housing": true
+ },
+ {
+  "region": "new-england",
+  "name": "Lost Nation Theater",
+  "city": "Montpelier, VT",
+  "url": "https://lostnationtheater.org/auditions-and-employment.html",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Provides housing for out-of-state guest artists; actor rate not given (its audition page)",
+  "housing": true
+ },
+ {
+  "region": "new-england",
+  "name": "Trinity Repertory",
+  "city": "Providence, RI",
+  "url": "https://www.trinityrep.com/about/work-with-us/",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "$700/week non-union principals, no housing (2026-27 notice)"
+ },
+ {
+  "region": "new-england",
+  "name": "Shakespeare on the Sound",
+  "city": "Rowayton, CT",
+  "url": "https://www.shakespeareonthesound.org/auditions",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$600/week non-union plus train travel (its audition page)"
+ },
+ {
+  "region": "new-england",
+  "name": "Gloucester Stage",
+  "city": "Gloucester, MA",
+  "url": "https://gloucesterstage.com/auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "$677/week Equity (2026 season notice)"
+ },
+ {
+  "region": "new-england",
+  "name": "Huntington Theatre",
+  "city": "Boston, MA",
+  "url": "https://www.huntingtontheatre.org/auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Equity contract (LORT B); rate not on its page"
+ },
+ {
+  "region": "new-england",
+  "name": "Weathervane Theatre",
+  "city": "Whitefield, NH",
+  "url": "https://weathervanenh.org/work-with-us/",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "$610/week Equity (2026 season notice, 2025 rate)"
+ },
+ {
+  "region": "new-england",
+  "name": "Westport Country Playhouse",
+  "city": "Westport, CT",
+  "url": "https://www.westportplayhouse.org/casting-auditions/",
+  "mode": "all",
+  "pay": "confirmed",
+  "pay_basis": "Equity contract (LORT); rate not confirmed"
+ },
+ {
+  "region": "new-england",
+  "name": "Dorset Theatre Festival",
+  "city": "Dorset, VT",
+  "url": "https://dorsettheatrefestival.org/submissions",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "Equity contract (SPT); rate not confirmed"
+ },
+ {
+  "region": "new-england",
+  "name": "Northern Stage",
+  "city": "White River Junction, VT",
+  "url": "https://northernstage.org/employment-auditions/",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "Equity contract (LORT D); rate not confirmed"
+ },
+ {
+  "region": "new-england",
+  "name": "Theater at Monmouth",
+  "city": "Monmouth, ME",
+  "url": "https://theateratmonmouth.org/about-us/work-with-us/",
+  "mode": "casting",
+  "pay": "confirmed",
+  "pay_basis": "Hires Equity and non-Equity actors; rate not confirmed"
+ },
+ {
+  "region": "new-england",
+  "name": "Portland Stage",
+  "city": "Portland, ME",
+  "url": "https://www.portlandstage.org/work-with-us/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Penobscot Theatre",
+  "city": "Bangor, ME",
+  "url": "https://www.penobscottheatre.org/audition/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Good Theater",
+  "city": "Portland, ME",
+  "url": "https://www.goodtheater.com/work-with-us",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Vermont Stage",
+  "city": "Burlington, VT",
+  "url": "https://www.vermontstage.org/contact",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Weston Theater Company",
+  "city": "Weston, VT",
+  "url": "https://westontheater.org/career-opportunities",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Seacoast Repertory",
+  "city": "Portsmouth, NH",
+  "url": "https://www.seacoastrep.org/jobs-auditions",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Shakespeare & Company",
+  "city": "Lenox, MA",
+  "url": "https://shakespeare.org/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Barrington Stage",
+  "city": "Pittsfield, MA",
+  "url": "https://barringtonstageco.org/about-the-company/casting/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Berkshire Theatre Group",
+  "city": "Pittsfield, MA",
+  "url": "https://www.berkshiretheatregroup.org/casting-auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Williamstown Theatre Festival",
+  "city": "Williamstown, MA",
+  "url": "https://www.wtfestival.org/jobs/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Cape Playhouse",
+  "city": "Dennis, MA",
+  "url": "https://capeplayhouse.com/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Commonwealth Shakespeare Company",
+  "city": "Boston, MA",
+  "url": "https://commshakes.org/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "American Repertory Theater",
+  "city": "Cambridge, MA",
+  "url": "https://americanrepertorytheater.org/about-us/work-with-us/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "SpeakEasy Stage",
+  "city": "Boston, MA",
+  "url": "https://speakeasystage.com/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Lyric Stage Boston",
+  "city": "Boston, MA",
+  "url": "https://www.lyricstage.com/about-us/work-with-us/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Central Square Theater",
+  "city": "Cambridge, MA",
+  "url": "https://www.centralsquaretheater.org/about/work-with-us/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Greater Boston Stage",
+  "city": "Stoneham, MA",
+  "url": "https://www.greaterbostonstage.org/about-us/auditions/",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Merrimack Repertory Theatre",
+  "city": "Lowell, MA",
+  "url": "https://mrt.org/about-mrt/work-with-mrt/",
+  "mode": "casting",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Umbrella Stage",
+  "city": "Concord, MA",
+  "url": "https://theumbrellaarts.org/performing-arts/stage-company-productions/auditions-opportunities",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Gamm Theatre",
+  "city": "Warwick, RI",
+  "url": "https://www.gammtheatre.org/auditions",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
+ },
+ {
+  "region": "new-england",
+  "name": "Hartford Stage",
+  "city": "Hartford, CT",
+  "url": "https://www.hartfordstage.org/auditions",
+  "mode": "all",
+  "pay": "unconfirmed",
+  "pay_basis": "Not stated"
  }
 ]

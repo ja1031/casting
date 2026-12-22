@@ -16,6 +16,28 @@ TITLES = re.compile(r"\b(anything goes|bridges of madison county|wedding singer|
 ALONE = re.compile(r"^\W*(?:auditions?(?: for)?|now casting for|casting call)?\W*(chicago|rent|company|once|waitress|annie|frozen|assassins|carousel|gypsy|peter pan)\W*$", re.I)
 SECTION = re.compile(r"now casting for|^(auditions?|casting call|audition notice)\s*(notice)?\s*(for\b|:)\s*\S", re.I)
 
+CAST = re.compile(r"\b(has|have) been (pre-?)?cast\b|\bprecast\b|\brole (is )?(filled|cast)\b|\(cast\)|: cast\b", re.I)
+UNPAID = re.compile(r"\bno pay\b|\bunpaid\b|\bnon-?paid\b|\bnot paid\b|\bno compensation\b|pay (rate|type):? none", re.I)
+HOUSED = re.compile(r"housing[^.]{0,60}\b(provided|available|included|offered|covered)\b|\b(provides?|offers?|includes?|plus) [^.]{0,40}\b(housing|lodging)\b|housing (and travel )?stipend|room (and|&) board|travel, room", re.I)
+UNHOUSED = re.compile(r"housing[^.]{0,40}\b(not|cannot|can't)\b|\bnot? (able to )?(provide|offer|providing|offering)?[^.]{0,20}housing|unable to provide housing|must have [^.]{0,20}housing|with housing in", re.I)
+WEEKLY = re.compile(r"\$\s?([\d,]+)(?:\.\d\d)?\s*(?:/|per |a |an )?\s*(?:week\b|weekly|wk\b)", re.I)
+
+def gate(lines, source, cfg):
+    """True if the notice provides housing or pays at least high_pay_per_week."""
+    if any(HOUSED.search(l) and not UNHOUSED.search(l) for l in lines): return True
+    if source.get("housing") and not any(UNHOUSED.search(l) for l in lines): return True
+    pay = [int(m[1].replace(",", "") or 0) for l in lines for m in WEEKLY.finditer(l)]
+    return max(pay + [source.get("weekly_pay", 0)]) >= cfg["high_pay_per_week"]
+
+def gendered_name(l):
+    """For lines with no age: the gender has to describe the role, not sit inside a title or sentence."""
+    m = NAMED.match(l)
+    if not m: return False
+    name = l[:m.end()].strip(" :(–—-")
+    if M.fullmatch(name) or F.fullmatch(name): return True
+    rest = l[m.end():m.end()+60]
+    return bool(M.search(rest) or F.search(rest) or ANYG.search(rest))
+
 def ages(s):
     p = PLAYS.search(s)
     if p: return [(int(p[1]), int(p[1]))]
@@ -38,16 +60,17 @@ def male_ok(s):
 def roles(lines, cfg):
     """[(text, matches)] for every line that reads like a role description."""
     out = []
+    lines = [l.replace("\u2019", "'").replace("\u2018", "'") for l in lines]
     for i, l in enumerate(lines):
         head = l[:160]
-        if len(l) < 4 or NOTROLE.search(head): continue
+        if len(l) < 4 or re.match(r"\W*note\b", l, re.I) or NOTROLE.search(head): continue
         g = bool(M.search(head) or F.search(head) or ANYG.search(head))
         nxt = lines[i+1] if i+1 < len(lines) else ""
         if g and not ages(head) and len(l) < 40 and len(nxt) < 40 and ages(nxt) and not NOTROLE.search(nxt): head += ", " + nxt
         a, named = ages(head), bool(NAMED.match(l))
         starts = bool(re.match(r"\W*((male|female|man|woman|any gender|all genders)\b)", l, re.I))
-        if not ((g and (a or named or starts)) or (a and (named or OTHER.search(head) or WHITE.search(head)))): continue
-        ok = (male_ok(head) if cfg["gender"] == "male" else True) \
+        if not ((g and (a or gendered_name(l) or starts)) or (a and (named or OTHER.search(head) or WHITE.search(head)))): continue
+        ok = not CAST.search(l) and (male_ok(head) if cfg["gender"] == "male" else True) \
             and (not a or any(lo <= cfg["age_max"] and hi >= cfg["age_min"] for lo, hi in a)) \
             and (not OTHER.search(head) or bool(WHITE.search(head)) or not cfg["ethnicity"])
         name = lines[i-1].rstrip(": ") if i and not named and len(lines[i-1]) < 45 and not NOTROLE.search(lines[i-1]) else ""
@@ -68,10 +91,11 @@ def musical_line(l):
 
 def judge(section, cfg):
     """None = leave out. Otherwise (matching roles, True if the notice describes roles)."""
+    if any(UNPAID.search(l) for l in section): return None
     r = roles(section, cfg); hit = [t for t, ok in r if ok]
     if cfg["exclude_musicals"]:
         season = any(SEASON.search(l) for l in section)
         titled = any(musical_line(l) and len(l) < 60 for l in section[:4])
-        if titled or (any(MUSICAL.search(l) for l in section) and not (season and hit)): return None
+        if titled or (any(MUSICAL.search(l) for l in section) and not season): return None
     if r: return (hit, True) if hit else None
     return ([], False) if cfg["include_notices_without_role_details"] else None
