@@ -277,7 +277,7 @@
   },
   "https://lagunaplayhouse.com/work-with-us/": {
    "lines": null,
-   "fails": 1,
+   "fails": 2,
    "error": "HTTP 520"
   },
   "https://mccoyrigby.com/casting/": {
@@ -490,8 +490,8 @@
   },
   "https://thewaywardartist.org/audition/": {
    "lines": null,
-   "fails": 1,
-   "error": "ProxyError"
+   "fails": 2,
+   "error": "ConnectionError"
   },
   "https://mavericktheater.com/auditions/": {
    "lines": [
