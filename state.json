@@ -118,7 +118,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": true
   },
   "https://www.lbshakespeare.org/pages/audition-notice": {
@@ -167,7 +167,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": true
   },
   "https://theatricum.com/about-us/auditions/": {
@@ -179,7 +179,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.kingsmenshakespeare.org/festival/auditions.html": {
@@ -205,7 +205,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://indieshakes.org/opportunities": {
@@ -217,7 +217,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.anoisewithin.org/about-us/auditions/": {
@@ -233,7 +233,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.scr.org/about/about-scr-landing/employment-and-auditions/": {
@@ -252,7 +252,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://ictlongbeach.org/auditions-for-artists/": {
@@ -293,7 +293,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.pasadenaplayhouse.org/jobs": {
@@ -325,12 +325,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://lagunaplayhouse.com/work-with-us/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "HTTP 520"
   },
   "https://mccoyrigby.com/casting/": {
@@ -363,7 +363,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.eastwestplayers.org/ewp-casting": {
@@ -383,7 +383,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.latinotheaterco.org/casting": {
@@ -399,7 +399,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.octheatreguild.org/regional-auditions": {
@@ -439,7 +439,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://bostoncourtpasadena.org/workwithus/": {
@@ -456,7 +456,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://antaeus.org/auditions-announcements": {
@@ -467,7 +467,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.shakespearecenter.org/auditions": {
@@ -478,7 +478,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://shakespearebythesea.org/participate/audition/": {
@@ -492,7 +492,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://odysseytheatre.com/about/auditions/": {
@@ -515,7 +515,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.scshakespearefest.org/auditions": {
@@ -538,12 +538,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://thewaywardartist.org/audition/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "ConnectionError"
   },
   "https://mavericktheater.com/auditions/": {
@@ -563,7 +563,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://atc.org/auditions-submissions/": {
@@ -580,7 +580,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.swshakespeare.org/auditions": {
@@ -590,7 +590,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://flagshakes.org/jobs/": {
@@ -618,7 +618,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.theroguetheatre.org/auditions": {
@@ -636,7 +636,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.livetheatreworkshop.org/audition": {
@@ -680,7 +680,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://childsplayaz.org/employment/": {
@@ -699,7 +699,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://phoenixtheatre.com/about-us/audition-callback-and-casting-information/": {
@@ -745,7 +745,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.blacktheatretroupe.org/new-page-3": {
@@ -780,7 +780,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://invisibletheatre.com/opportunities": {
@@ -802,7 +802,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.borderlandstheater.org/general-auditions/": {
@@ -845,12 +845,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://apublicfit.org/audition/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "ConnectionError"
   },
   "https://www.theatre.vegas/auditions": {
@@ -861,7 +861,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://laketahoeshakespeare.com/auditions/": {
@@ -886,7 +886,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://callboard.sites.unlv.edu/auditions/": {
@@ -912,7 +912,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": true
   },
   "https://www.bruka.org/auditionscastlists": {
@@ -958,12 +958,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://theatrepugetsound.org/torch/jobs-and-auditions/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "ConnectionError"
   },
   "https://www.seattlerep.org/about-us/employment/casting": {
@@ -990,7 +990,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://taproottheatre.org/auditions/": {
@@ -1013,7 +1013,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.seattlepublictheater.org/auditions": {
@@ -1058,7 +1058,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.sct.org/about-us/work-with-us/auditions/": {
@@ -1083,14 +1083,14 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.unionartscenter.org/about/work-with-us/": {
    "lines": [],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.artswest.org/artist-submissions/": {
@@ -1143,7 +1143,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://soundtheatrecompany.org/work-with-us/": {
@@ -1157,7 +1157,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://keycitypublictheatre.org/auditions": {
@@ -1180,7 +1180,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.pcs.org/about/casting-and-script-submission": {
@@ -1210,7 +1210,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://artistsrep.org/about/audition-information/": {
@@ -1228,7 +1228,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://portlandplayhouse.org/auditions/": {
@@ -1250,7 +1250,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://profiletheatre.org/auditions/": {
@@ -1367,7 +1367,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.experiencetheatreproject.org/auditions": {
@@ -1476,7 +1476,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://bagnbaggage.org/audition-information/": {
@@ -1538,7 +1538,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.octc.org/auditions": {
@@ -1575,12 +1575,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://portlandtheatre.com/auditions/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "HTTP 403"
   },
   "https://thirdrailrep.org/audition/": {
@@ -1592,7 +1592,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://clackamasrep.org/auditions/": {
@@ -1611,7 +1611,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.corribtheatre.org/auditions": {
@@ -1623,7 +1623,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://milagro.org/casting-script-submissions/": {
@@ -1670,7 +1670,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.octheatre.org/audition": {
@@ -1693,7 +1693,7 @@
     "Subscribe Here",
     "eCommerce Shopping Cart powered by MightyMerchant"
    ],
-   "fails": 11,
+   "fails": 12,
    "error": "HTTP 403",
    "checked": "2026-12-22T20:09:19.931536+00:00",
    "match": false
@@ -1709,7 +1709,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.studiotenn.com/auditions": {
@@ -1719,7 +1719,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.nashvilleshakes.org/auditions": {
@@ -1772,7 +1772,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": true
   },
   "https://www.streettheatrecompany.org/auditions": {
@@ -1834,7 +1834,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.vergetheater.com/audition": {
@@ -1851,17 +1851,17 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://actorsbridge.org/currentseason/auditions/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "ConnectionError"
   },
   "https://ccplayhouse.com/casting-auditions/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "ConnectionError"
   },
   "https://roxyregionaltheatre.org/get-involved/auditions/": {
@@ -1876,14 +1876,14 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://hvshakespeare.org/join-our-team": {
    "lines": [],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.redbulltheater.com/opportunities": {
@@ -1899,7 +1899,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://irishrep.org/about-us/work-with-us": {
@@ -1913,7 +1913,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://sohorep.org/jobs/": {
@@ -1929,7 +1929,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://twusa.org/about/work-with-us/": {
@@ -1969,7 +1969,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://thepublictheatre.org/audition/": {
@@ -2017,11 +2017,12 @@
     "Lewiston, ME 04240",
     "Business: (207) 782-2211",
     "Tickets: (207) 782-3200",
-    "Follow"
+    "Follow",
+    "Secret Link"
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": true
   },
   "https://lostnationtheater.org/auditions-and-employment.html": {
@@ -2160,7 +2161,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.trinityrep.com/about/work-with-us/": {
@@ -2175,7 +2176,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.shakespeareonthesound.org/auditions": {
@@ -2234,7 +2235,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://gloucesterstage.com/auditions/": {
@@ -2283,7 +2284,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.huntingtontheatre.org/auditions/": {
@@ -2338,7 +2339,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://weathervanenh.org/work-with-us/": {
@@ -2409,7 +2410,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.westportplayhouse.org/casting-auditions/": {
@@ -2450,7 +2451,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://dorsettheatrefestival.org/submissions": {
@@ -2474,7 +2475,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://northernstage.org/employment-auditions/": {
@@ -2510,7 +2511,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://theateratmonmouth.org/about-us/work-with-us/": {
@@ -2525,7 +2526,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.portlandstage.org/work-with-us/": {
@@ -2540,7 +2541,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.penobscottheatre.org/audition/": {
@@ -2566,7 +2567,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.goodtheater.com/work-with-us": {
@@ -2580,7 +2581,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.vermontstage.org/contact": {
@@ -2594,14 +2595,14 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://westontheater.org/career-opportunities": {
    "lines": [],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.seacoastrep.org/jobs-auditions": {
@@ -2616,7 +2617,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://shakespeare.org/auditions/": {
@@ -2633,7 +2634,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://barringtonstageco.org/about-the-company/casting/": {
@@ -2663,7 +2664,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.berkshiretheatregroup.org/casting-auditions/": {
@@ -2808,14 +2809,14 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.wtfestival.org/jobs/": {
    "lines": [],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://capeplayhouse.com/auditions/": {
@@ -2833,7 +2834,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://commshakes.org/auditions/": {
@@ -2896,9 +2897,9 @@
     "CSC is a 501(c)(3) nonprofit organization.",
     "Copyright © 2026 · All Rights Reserved · Commonwealth Shakespeare Company"
    ],
-   "fails": 1,
-   "error": "ReadTimeout",
-   "checked": "2026-12-29T13:00:40.901469+00:00",
+   "fails": 0,
+   "error": "",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://americanrepertorytheater.org/about-us/work-with-us/": {
@@ -2934,7 +2935,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://speakeasystage.com/auditions/": {
@@ -3046,7 +3047,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.lyricstage.com/about-us/work-with-us/auditions/": {
@@ -3056,7 +3057,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.centralsquaretheater.org/about/work-with-us/auditions/": {
@@ -3081,7 +3082,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.greaterbostonstage.org/about-us/auditions/": {
@@ -3092,12 +3093,12 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://mrt.org/about-mrt/work-with-mrt/": {
    "lines": null,
-   "fails": 12,
+   "fails": 13,
    "error": "ConnectionError"
   },
   "https://theumbrellaarts.org/performing-arts/stage-company-productions/auditions-opportunities": {
@@ -3179,7 +3180,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.gammtheatre.org/auditions": {
@@ -3435,7 +3436,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   },
   "https://www.hartfordstage.org/auditions": {
@@ -3447,7 +3448,7 @@
    ],
    "fails": 0,
    "error": "",
-   "checked": "2026-12-30T12:59:46.022292+00:00",
+   "checked": "2026-12-31T12:58:41.735152+00:00",
    "match": false
   }
  },
